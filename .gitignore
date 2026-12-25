@@ -1,0 +1,4 @@
+# preview images the art scripts write next to the sprites
+art/_*
+node_modules/
+.DS_Store
